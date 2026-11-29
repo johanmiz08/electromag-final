@@ -1,1 +1,3 @@
 # electromag-final
+MendezIzqJohan
+SanchezRJesus
